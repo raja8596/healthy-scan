@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Scan | AI-Powered Health Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Header -->
+    <header class="glass">
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            <span>Healthy Scan</span>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#scan">Body Scan</a></li>
+                <li><a href="disease.html">Diseases</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="hospital.html">Hospitals</a></li>
+                <li><a href="bb.html">Blood Banks</a></li>
+                <li><a href="HANATOMY.HTML">Human Anatomy</a></li>
+                <li><a href="#library">Health Library</a></li>
+                <li><a href="#DISCOVERY">Discovery</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn btn-secondary"><i class="fas fa-robot"></i> AI Chat</button>
+            <button class="btn btn-primary"><i class="fas fa-user-md"></i> Consult</button>
+        </div>
+
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Scan. Understand. Heal. — The Future of Health.</h1>
+            <p>AI-powered health scanner that detects symptoms, connects you to doctors, hospitals, and blood banks.</p>
+
+            <div class="hero-buttons">
+                <button class="btn btn-primary"><i class="fas fa-search"></i> Start AI Body Scan</button>
+                <button class="btn btn-secondary"><i class="fas fa-book-medical"></i> Explore Human Body</button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>10M+</h3>
+                    <p>Scans Completed</p>
+                </div>
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Expert Doctors</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Accuracy Rate</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hologram-container">
+                <div class="hologram">
+                    <div class="hologram-body"></div>
+                    <div class="scan-line"></div>
+                    <div class="pulse pulse-1"></div>
+                    <div class="pulse pulse-2"></div>
+                    <div class="pulse pulse-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Body Scan Section -->
+    <section id="scan" class="ai-scan">
+        <div class="section-header">
+            <h2>AI Body Scan</h2>
+            <p>Our advanced AI analyzes symptoms and provides accurate health insights</p>
+        </div>
+
+        <div class="scan-container">
+            <div class="scan-visual glass">
+                <div class="scan-model">
+                    <div class="body-outline">
+                        <!-- Body outline would be here in a real implementation -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="scan-results glass">
+                <h3>Scan Results</h3>
+                <div class="result-item">
+                    <div class="result-label">Affected Area</div>
+                    <div class="result-value">Respiratory System</div>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-label">Probable Conditions</div>
+                    <div class="result-value">Upper Respiratory Infection, Allergic Rhinitis</div>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-label">Severity</div>
+                    <div class="result-value"><span class="severity low">Low</span></div>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-label">Recommendations</div>
+                    <div class="result-value">Rest, Hydration, Over-the-counter antihistamines</div>
+                </div>
+
+                <button class="btn btn-primary" style="margin-top: 20px;">
+                    <i class="fas fa-user-md"></i> Consult Doctor for Verification
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="section-header">
+            <h2>Our Advanced Features</h2>
+            <p>Comprehensive health solutions powered by cutting-edge AI technology</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <h3>Symptom Detection</h3>
+                <p>Advanced AI algorithms analyze symptoms and provide accurate preliminary diagnoses with 98% accuracy.
+                </p>
+            </div>
+
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>Doctor Integration</h3>
+                <p>Connect with verified medical professionals for consultations and second opinions through our
+                    platform.</p>
+            </div>
+
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-hospital"></i>
+                </div>
+                <h3>Hospital Finder</h3>
+                <p>Locate nearby hospitals with real-time availability of facilities, specialists, and emergency
+                    services.</p>
+            </div>
+
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-tint"></i>
+                </div>
+                <h3>Blood Bank Availability</h3>
+                <p>Check real-time blood stock levels at nearby blood banks and request donations when needed.</p>
+            </div>
+
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Human Anatomy Library</h3>
+                <p>Comprehensive 3D models and detailed information about human anatomy for students and professionals.
+                </p>
+            </div>
+
+            <div class="feature-card glass fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-book-medical"></i>
+                </div>
+                <h3>Disease Database</h3>
+                <p>Access detailed information on thousands of diseases, symptoms, treatments, and prevention methods.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Library Section -->
+    <section id="library" class="knowledge-library">
+        <div class="section-header">
+            <h2>Medical Knowledge Library</h2>
+            <p>Comprehensive educational resources for students and healthcare professionals</p>
+        </div>
+
+        <div class="library-grid">
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Cardiovascular System</h3>
+                <p>Detailed 3D models and information about the heart, blood vessels, and circulatory system.</p>
+            </div>
+
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-lungs"></i>
+                </div>
+                <h3>Respiratory System</h3>
+                <p>Explore the anatomy and function of lungs, airways, and the respiratory process.</p>
+            </div>
+
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Nervous System</h3>
+                <p>Comprehensive guide to the brain, spinal cord, nerves, and neurological functions.</p>
+            </div>
+
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-bone"></i>
+                </div>
+                <h3>Musculoskeletal System</h3>
+                <p>Detailed information about bones, joints, muscles, and connective tissues.</p>
+            </div>
+
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-allergies"></i>
+                </div>
+                <h3>Common Diseases</h3>
+                <p>Information on symptoms, causes, diagnosis, and treatment of common medical conditions.</p>
+            </div>
+
+            <div class="library-card glass fade-in">
+                <div class="library-icon">
+                    <i class="fas fa-dna"></i>
+                </div>
+                <h3>Genetic Disorders</h3>
+                <p>Comprehensive database of hereditary conditions and genetic abnormalities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Healthy Scan</h3>
+                <p>Empowering health through AI-driven diagnostics and comprehensive medical resources.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a target="_blank" href="https://www.linkedin.com/in/rudra-pratap-a4a176353/"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#scan">Body Scan</a></li>
+                    <li><a href="#diseases">Diseases</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#hospitals">Hospitals</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#anatomy">Human Anatomy</a></li>
+                    <li><a href="#library">Health Library</a></li>
+                    <li><a href="#">Medical News</a></li>
+                    <li><a href="#">Research Papers</a></li>
+                    <li><a href="#">Health Tips</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Contact Email: support@healthyscan.ai</p>
+            <p>Copyright © 2025 Healthy Scan — "Empowering health through AI."</p>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Fade-in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(element => {
+            fadeInObserver.observe(element);
+        });
+
+        // Particle.js background
+        // In a real implementation, we would initialize particles.js here
+        // For this demo, we'll simulate the effect with CSS
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('nav');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('nav-menu');
+
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+
+    </script>
+</body>
+
+</html>
